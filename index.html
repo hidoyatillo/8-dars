@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8 - dars(flex)</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+   <h1>Flexbox (Container) - ota elementga berilgan xossalar</h1> 
+   <ul>
+        <li>justify-content</li>
+        <li>align-items</li>
+        <li>flex-direction</li>
+        <li>flex-wrap</li>
+        <li>gap</li>
+   </ul>
+   <hr>
+
+   <!-- 1 - Justify-content - asosiy o'q(X) bo'yicha joylashuv -->
+
+   <div class="flexBox1">
+    <div class="item1">item1</div>
+    <div class="item2">item2</div>
+    <div class="item3">item3</div>
+   </div>
+   <hr>
+
+   <!-- 2 - Align-items - kesuvchi o'q(Y) bo'yicha joylashuv -->
+
+   <div class="flexBox2">
+    <div class="item1">item1</div>
+    <div class="item2">item2</div>
+    <div class="item3">item3</div>
+   </div>
+   <br><hr>
+   
+   <!-- 3 - Flex-direction - flex elementlar qaysi yo'nalishda joylashadi -->
+
+   <section class="flexBox3">
+    <h2>Products</h2>
+    <div class="products">
+    <div class="item1">item1</div>
+    <div class="item2">item2</div>
+    <div class="item3">item3</div>
+    </div>
+   </section>
+
+   <!-- 4 - Flex-wrap - elementlar bir qatorga sigmasa pastgi qatorga tushirib yuboradi -->
+
+   <section class="flexBox4">
+    <div class="item1">item1</div>
+    <div class="item1">item1</div>
+    <div class="item2">item2</div>
+    <div class="item2">item2</div>
+    <div class="item3">item3</div>
+    <div class="item3">item3</div>
+   </section>
+</body>
+
+</html>
+<!--  - FLEX CONTAINER BERILADIGAN ASOSIY XOSSALAR
+
+1) display: flex;
+   → elementni flex konteynerga aylantiradi
+
+2) justify-content:
+  → ASOSIY O‘Q bo‘yicha joylashuv (gorizontal yoki vertikal)
+  flex-start     → boshidan
+  center        → markaz
+  flex-end       → oxiridan
+  space-between → orasini ochadi
+  space-around  → chetlarda joy qoldiradi
+  space-evenly  → hammasi teng
+
+3) flex-direction:
+   → flex elementlar qaysi yo‘nalishda joylashadi
+   row            → chapdan o‘ngga (default)
+   row-reverse    → o‘ngdan chapga
+   column         → yuqoridan pastga
+   column-reverse → pastdan yuqoriga
+
+
+4) align-items:
+   → KESISHUVCHI O‘Q bo‘yicha(Y) joylashuv (vertikal yoki gorizontal)
+   flex-start.  → boshidan
+   center      → markaz
+   flex-end.    → oxiridan
+
+5) flex-wrap:
+   → joy yetmasa pastga tushirish
+   nowrap  → tushmaydi (default)
+   wrap    → keyingi qatorga o‘tadi
+   wrap-reverse → teskari tushadi
+
+6) gap:
+   → elementlar orasidagi masofa
+   gap: 10px;
+   gap: 20px 40px; → row-gap va column-gap -->
